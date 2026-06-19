@@ -60,7 +60,7 @@ export const About = () => {
               </div>
 
               {[
-                { label: "Address", val: "Pipal Chowk\nBiratnagar 56613, Nepal" },
+                { label: "Address", val: "Himsikhar Marg\nBiratnagar, Nepal" },
                 { label: "Phone", val: "+977 9852078275" },
                 { label: "Hours", val: "Sunday – Friday\n9:00 AM to 5:00 PM" },
                 { label: "Status", val: "Currently Open" },

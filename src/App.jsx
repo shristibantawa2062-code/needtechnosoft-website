@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useFadeIn } from "./hooks/useFadeIn";
+import { useMetadata } from "./hooks/useMetadata";
 import { Navbar } from "./components/Navbar";
 import { Home } from "./components/Home";
 import { Ticker } from "./components/Ticker";
@@ -295,6 +296,13 @@ const GlobalStyles = () => (
 export default function App() {
   const [active, setActive] = useState("Home");
   useFadeIn();
+  useMetadata({
+    title: "Need Technosoft | Software Company in Biratnagar, Nepal",
+    description: "Need Technosoft Pvt Ltd is a premier software company based in Biratnagar, Nepal. We specialize in custom software development, mobile apps, web applications, and digital solutions with a 5-star Google review rating.",
+    keywords: "Need Technosoft, software company Nepal, IT company Biratnagar, web development Biratnagar, mobile app development Nepal, Nepal software development, custom software Biratnagar",
+    ogImage: "/og-image.png",
+    ogUrl: "https://needtechnosoft.com.np"
+  });
 
   return (
     <>
