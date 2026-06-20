@@ -38,7 +38,7 @@ export const Footer = () => {
           flexDirection: "row", flexWrap: "wrap", gap: 14, textAlign: "left",
         }}>
           <div style={{ fontSize: 12, color: "var(--dim)" }}>
-            © 2025 <span style={{ color: "var(--cyan)" }}>Need Technosoft Pvt Ltd</span>. All rights reserved.
+            © {new Date().getFullYear()} <span style={{ color: "var(--cyan)" }}>Need Technosoft Pvt Ltd</span>. All rights reserved.
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12, color: "var(--muted)" }}>
             <span style={{ color: "#FFB800", letterSpacing: -1, fontSize: 14 }}>★★★★★</span>
